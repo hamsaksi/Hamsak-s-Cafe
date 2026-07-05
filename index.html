@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hamsak's Cafe</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>🍽 Hamsak's cafe</h1>
+
+<p>Fresh • Delicious • Homemade</p>
+
+<div class="cart">
+🛒 Cart :
+<span id="cart-count">0</span>
+</div>
+
+</header>
+
+<section class="filters">
+
+<button class="active" onclick="filterMenu('all')">All</button>
+
+<button onclick="filterMenu('starter')">Starters</button>
+
+<button onclick="filterMenu('main')">Mains</button>
+
+<button onclick="filterMenu('dessert')">Desserts</button>
+
+<button onclick="filterMenu('drink')">Drinks</button>
+
+</section>
+
+<section class="menu">
+
+<div class="card starter">
+<img src="images/garlic bread.png" alt="Garlic Bread">
+<h3>Garlic Bread</h3>
+<p>₹120</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card starter">
+<img src="images/spring rolls.png">
+<h3>Spring Rolls</h3>
+<p>₹150</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card main">
+<img src="images/chicken biryani.png">
+<h3>Chicken Biryani</h3>
+<p>₹320</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card main">
+<img src="images/paneer butter masala.png">
+<h3>Paneer Butter Masala</h3>
+<p>₹280</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card dessert">
+<img src="images/chocolate lava cake.png">
+<h3>Chocolate Cake</h3>
+<p>₹180</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card dessert">
+<img src="images/ice cream.png">
+<h3>Ice Cream</h3>
+<p>₹120</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card drink">
+<img src="images/mango shake.png">
+<h3>Mango Shake</h3>
+<p>₹140</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+<div class="card drink">
+<img src="images/cold coffee.png">
+<h3>Cold Coffee</h3>
+<p>₹160</p>
+<button onclick="addCart()">Add to Cart</button>
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
